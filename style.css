@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5; /* light pink background */
+    padding: 40px;
+}
+
+h2 {
+    text-align: center;
+    color: #c71585; /* dark pink */
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #ff69b4; /* hot pink */
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #ffe4ec; /* very light pink */
+}
+
+a {
+    text-decoration: none;
+    color: #ff1493; /* deep pink */
+    font-weight: bold;
+}
+
+a:hover {
+    color: #c71585; /* dark pink */
+}
+
+form {
+    width: 40%;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 5px;
+    border: 2px solid #ffb6c1; /* light pink border */
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ffb6c1;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #ff69b4; /* pink button */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #ff1493; /* darker pink */
+}
+
+.add-btn {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 10px;
+    background-color: #ff69b4;
+    color: white;
+    border-radius: 4px;
+}
